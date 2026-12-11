@@ -39,6 +39,12 @@ const Navbar = () => {
             url: '/colortrip',
             keywords: 'colortrip, dye, tie-dye, fiber, recipe, color picker, RGB, RYB, Procion, fabric dye, color wheel'
         },
+        {
+            title: 'PalettePal',
+            description: 'Pick a color, get an acrylic paint recipe.',
+            url: '/palettepal',
+            keywords: 'palettepal, paint, acrylic, mixing, mixer, recipe, color picker, color wheel, palette, pigment, artist, painting, photo, harmony'
+        },
         { title: 'Games', description: 'All our mobile games', url: '/', keywords: 'games, gaming, mobile games, apps, entertainment, fun, play, interactive' },
         {
             title: 'Learning',
@@ -101,6 +107,9 @@ const Navbar = () => {
                                 </Link>
                                 <Link href="/colortrip" className="block px-4 py-3 text-sm text-gray-700 hover:bg-white/50 transition-colors rounded-lg mx-2">
                                     ColorTrip
+                                </Link>
+                                <Link href="/palettepal" className="block px-4 py-3 text-sm text-gray-700 hover:bg-white/50 transition-colors rounded-lg mx-2">
+                                    PalettePal
                                 </Link>
                             </div>
                         </div>
@@ -218,6 +227,13 @@ const Navbar = () => {
                                 onClick={() => setIsMobileMenuOpen(false)}
                             >
                                 ColorTrip
+                            </Link>
+                            <Link
+                                href="/palettepal"
+                                className="block text-gray-600 hover:text-black transition-colors text-sm font-medium uppercase ml-2"
+                                onClick={() => setIsMobileMenuOpen(false)}
+                            >
+                                PalettePal
                             </Link>
                         </div>
 

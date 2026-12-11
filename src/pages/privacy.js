@@ -20,7 +20,7 @@ const PrivacyPolicy = () => {
                         Privacy
                     </h1>
                     <p className="text-lg text-gray-600 max-w-xl mx-auto mb-12">Your privacy matters to us</p>
-                    <p className="text-sm text-gray-500 mb-12">Last Updated: October 14, 2025 - Updated</p>
+                    <p className="text-sm text-gray-500 mb-12">Last Updated: December 11, 2026</p>
                 </div>
             </div>
 
@@ -29,8 +29,8 @@ const PrivacyPolicy = () => {
                 <div className="max-w-4xl mx-auto px-4 sm:px-6">
                     <div className="backdrop-blur-sm bg-white/20 rounded-2xl p-8 border border-white/30 mb-8">
                         <p className="text-lg text-gray-700 leading-relaxed mb-6">
-                            At Confetti Software, we take your privacy seriously. Our apps, including Math Flash, SudokuPlus, TicTacToe+, and LineWatch+, are
-                            designed to respect your data and protect your privacy.
+                            At Confetti Software, we take your privacy seriously. Our apps, including Math Flash, SudokuPlus, TicTacToe+, LineWatch+, ColorTrip, and
+                            PalettePal, are designed to respect your data and protect your privacy.
                         </p>
                     </div>
 
@@ -93,6 +93,33 @@ const PrivacyPolicy = () => {
                                 You can disable push notifications at any time through your device settings. When notifications are disabled, we stop monitoring
                                 your preferences and delete any temporary data.
                             </p>
+                        </div>
+
+                        <div className="backdrop-blur-sm bg-white/20 rounded-2xl p-8 border border-white/30">
+                            <h2
+                                className="text-xl font-medium text-black mb-4"
+                                style={{
+                                    fontFamily: '-apple-system, BlinkMacSystemFont, "SF Pro Display", "Helvetica Neue", Helvetica, Arial, sans-serif'
+                                }}
+                            >
+                                PalettePal Specific Privacy
+                            </h2>
+                            <p className="text-sm text-gray-600 mb-4">PalettePal does not collect any data. Everything stays on your device:</p>
+                            <ul className="list-disc list-inside mb-4 text-sm text-gray-600 space-y-2">
+                                <li>
+                                    <strong>Photos:</strong> You choose reference photos with the system photo picker, which gives PalettePal access only to
+                                    the photo you pick. Photos are read on your device and are never uploaded.
+                                </li>
+                                <li>
+                                    <strong>Saved Palettes:</strong> Saved recipes and palettes, including a small copy of a palette&apos;s photo, are stored
+                                    only in the app on your device.
+                                </li>
+                                <li>
+                                    <strong>No Accounts, Ads, or Tracking:</strong> PalettePal has no sign-in, no ads, and no analytics, and it does not
+                                    connect to our servers.
+                                </li>
+                            </ul>
+                            <p className="text-sm text-gray-600">Deleting the app removes all of its data from your device.</p>
                         </div>
 
                         <div className="backdrop-blur-sm bg-white/20 rounded-2xl p-8 border border-white/30">

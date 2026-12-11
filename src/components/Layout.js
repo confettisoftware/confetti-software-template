@@ -8,7 +8,7 @@ import Link from 'next/link';
 const Layout = ({
     children,
     title = 'Confetti Software | Fun Apps for iPhone & iPad',
-    description = 'Fun apps for iPhone & iPad. Math Flash, SudokuPlus, TicTacToe+, LineWatch+, and ColorTrip on the App Store.'
+    description = 'Fun apps for iPhone & iPad. Math Flash, SudokuPlus, TicTacToe+, LineWatch+, ColorTrip, and PalettePal on the App Store.'
 }) => {
     return (
         <>
@@ -125,6 +125,14 @@ const Layout = ({
                                             price: '0',
                                             priceCurrency: 'USD'
                                         }
+                                    },
+                                    {
+                                        '@type': 'SoftwareApplication',
+                                        name: 'PalettePal',
+                                        description: 'Pick a color, get an acrylic paint recipe.',
+                                        url: 'https://confettisoftware.com/palettepal',
+                                        applicationCategory: 'DesignApplication',
+                                        operatingSystem: 'iOS'
                                     }
                                 ]
                             }
