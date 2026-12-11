@@ -132,7 +132,12 @@ const Layout = ({
                                         description: 'Pick a color, get an acrylic paint recipe.',
                                         url: 'https://confettisoftware.com/palettepal',
                                         applicationCategory: 'DesignApplication',
-                                        operatingSystem: 'iOS'
+                                        operatingSystem: 'iOS',
+                                        offers: {
+                                            '@type': 'Offer',
+                                            price: '0.99',
+                                            priceCurrency: 'USD'
+                                        }
                                     }
                                 ]
                             }
