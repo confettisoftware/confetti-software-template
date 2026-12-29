@@ -59,7 +59,12 @@ const Support = () => {
                         <div className="backdrop-blur-sm bg-white/20 rounded-2xl p-8 border border-white/30">
                             <h3 className="text-lg font-medium text-black mb-3">Do you collect personal data?</h3>
                             <p className="text-sm text-gray-600">
-                                No, we don&apos;t collect any personal data. All our apps are designed with privacy in mind.
+                                Our apps don&apos;t collect your name or email. Some show ads from Google, and LineWatch+ uses your location and notifications
+                                to do its job. Our{' '}
+                                <Link href="/privacy" className="text-black hover:underline font-medium">
+                                    privacy page
+                                </Link>{' '}
+                                explains what each app uses.
                             </p>
                         </div>
 
