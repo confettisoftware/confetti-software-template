@@ -52,8 +52,8 @@ const PrivacyPolicy = () => {
                                 <li>Approximate location (via IP address)</li>
                             </ul>
                             <p className="text-sm text-gray-600">
-                                This data is used solely to serve and measure ads. Confetti Software does not collect, store, or share personal data from any of
-                                our apps.
+                                This data is used solely to serve and measure ads. Confetti Software does not collect, store,
+                                or share this advertising data itself.
                             </p>
                         </div>
 
