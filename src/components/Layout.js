@@ -138,6 +138,14 @@ const Layout = ({
                                             price: '0.99',
                                             priceCurrency: 'USD'
                                         }
+                                    },
+                                    {
+                                        '@type': 'SoftwareApplication',
+                                        name: 'Noise Wheel',
+                                        description: 'Spin a color wheel to hear brown, pink and green noise.',
+                                        url: 'https://confettisoftware.com/noisewheel',
+                                        applicationCategory: 'HealthApplication',
+                                        operatingSystem: 'iOS'
                                     }
                                 ]
                             }
