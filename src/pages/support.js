@@ -51,7 +51,9 @@ const Support = () => {
 
                         <div className="backdrop-blur-sm bg-white/20 rounded-2xl p-8 border border-white/30">
                             <h3 className="text-lg font-medium text-black mb-3">Are your apps free?</h3>
-                            <p className="text-sm text-gray-600">All our apps are free with optional in-app purchases to remove ads.</p>
+                            <p className="text-sm text-gray-600">
+                                Some of our apps are free and some are a one-time purchase. Apps with ads offer an optional in-app purchase to remove them.
+                            </p>
                         </div>
 
                         <div className="backdrop-blur-sm bg-white/20 rounded-2xl p-8 border border-white/30">
@@ -64,7 +66,7 @@ const Support = () => {
                         <div className="backdrop-blur-sm bg-white/20 rounded-2xl p-8 border border-white/30">
                             <h3 className="text-lg font-medium text-black mb-3">What devices are supported?</h3>
                             <p className="text-sm text-gray-600">
-                                All our apps work on iPhone, iPad, and Mac with Apple Silicon. They require iOS 18.0 or later.
+                                All our apps work on iPhone, and many are designed for iPad too. Each app&apos;s App Store page lists the devices and iOS version it needs.
                             </p>
                         </div>
 
