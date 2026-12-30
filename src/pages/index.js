@@ -313,6 +313,31 @@ const Home = () => {
                                 </div>
                             </div>
                         </div>
+                        {/* GuessHue */}
+                        <div className="group">
+                            <div className="bg-white border border-black/[0.04] rounded-2xl shadow-[0_4px_20px_rgba(0,0,0,0.04)] hover:shadow-[0_8px_28px_rgba(0,0,0,0.07)] transition-[box-shadow,transform] duration-300 motion-safe:group-hover:-translate-y-0.5 overflow-hidden">
+                                <Link href="/guesshue" className="block">
+                                    <div className="aspect-square bg-gradient-to-br from-green-50/50 to-yellow-100/50 flex items-center justify-center p-4 sm:p-6 lg:p-8">
+                                        <div className="w-24 h-24 sm:w-28 sm:h-28 lg:w-32 lg:h-32 rounded-2xl shadow-[0_8px_20px_rgba(0,0,0,0.12)] overflow-hidden">
+                                            <Image
+                                                src="/images/guesshue-icon.png"
+                                                alt="GuessHue App Icon"
+                                                width={128}
+                                                height={128}
+                                                className="w-full h-full object-cover"
+                                            />
+                                        </div>
+                                    </div>
+                                </Link>
+                                <div className="p-4 sm:p-6 text-center">
+                                    <h3 className="text-lg font-medium text-black mb-3" style={{ textTransform: 'none' }}>
+                                        GuessHue
+                                    </h3>
+                                    <p className="text-sm text-gray-700 mb-4">Daily color mixing game</p>
+                                    <div className="text-xs text-gray-500 bg-gray-100 rounded-lg px-3 py-2 inline-block">Coming Soon</div>
+                                </div>
+                            </div>
+                        </div>
                     </div>
                 </div>
             </section>

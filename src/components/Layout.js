@@ -146,6 +146,14 @@ const Layout = ({
                                         url: 'https://confettisoftware.com/noisewheel',
                                         applicationCategory: 'HealthApplication',
                                         operatingSystem: 'iOS'
+                                    },
+                                    {
+                                        '@type': 'SoftwareApplication',
+                                        name: 'GuessHue',
+                                        description: 'Mix paint to match three new colors every day.',
+                                        url: 'https://confettisoftware.com/guesshue',
+                                        applicationCategory: 'GameApplication',
+                                        operatingSystem: 'iOS'
                                     }
                                 ]
                             }

@@ -51,6 +51,12 @@ const Navbar = () => {
             url: '/noisewheel',
             keywords: 'noise wheel, noisewheel, brown noise, pink noise, green noise, white noise, blue noise, violet noise, sleep, focus, sound machine, sleep timer'
         },
+        {
+            title: 'GuessHue',
+            description: 'Mix paint to match three new colors every day.',
+            url: '/guesshue',
+            keywords: 'guesshue, guess hue, color mixing, paint, mix, match, daily, puzzle, game, color game, hue, shade, streak'
+        },
         { title: 'Games', description: 'All our mobile games', url: '/', keywords: 'games, gaming, mobile games, apps, entertainment, fun, play, interactive' },
         {
             title: 'Learning',
@@ -119,6 +125,9 @@ const Navbar = () => {
                                 </Link>
                                 <Link href="/noisewheel" className="block px-4 py-3 text-sm text-gray-700 hover:bg-white/50 transition-colors rounded-lg mx-2">
                                     Noise Wheel
+                                </Link>
+                                <Link href="/guesshue" className="block px-4 py-3 text-sm text-gray-700 hover:bg-white/50 transition-colors rounded-lg mx-2">
+                                    GuessHue
                                 </Link>
                             </div>
                         </div>
@@ -250,6 +259,13 @@ const Navbar = () => {
                                 onClick={() => setIsMobileMenuOpen(false)}
                             >
                                 Noise Wheel
+                            </Link>
+                            <Link
+                                href="/guesshue"
+                                className="block text-gray-600 hover:text-black transition-colors text-sm font-medium uppercase ml-2"
+                                onClick={() => setIsMobileMenuOpen(false)}
+                            >
+                                GuessHue
                             </Link>
                         </div>
 
