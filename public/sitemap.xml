@@ -7,55 +7,67 @@
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://confettisoftware.com/about</loc>
+    <loc>https://confettisoftware.com/about/</loc>
     <lastmod>2024-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://confettisoftware.com/mathflash</loc>
+    <loc>https://confettisoftware.com/mathflash/</loc>
     <lastmod>2024-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://confettisoftware.com/sudokuplus</loc>
+    <loc>https://confettisoftware.com/sudokuplus/</loc>
     <lastmod>2024-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://confettisoftware.com/tictactoe</loc>
+    <loc>https://confettisoftware.com/tictactoe/</loc>
     <lastmod>2024-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://confettisoftware.com/palettepal</loc>
+    <loc>https://confettisoftware.com/linewatch/</loc>
+    <lastmod>2025-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://confettisoftware.com/colortrip/</loc>
+    <lastmod>2026-03-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://confettisoftware.com/palettepal/</loc>
     <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://confettisoftware.com/noisewheel</loc>
+    <loc>https://confettisoftware.com/noisewheel/</loc>
     <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://confettisoftware.com/guesshue</loc>
+    <loc>https://confettisoftware.com/guesshue/</loc>
     <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://confettisoftware.com/support</loc>
+    <loc>https://confettisoftware.com/support/</loc>
     <lastmod>2024-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://confettisoftware.com/privacy</loc>
+    <loc>https://confettisoftware.com/privacy/</loc>
     <lastmod>2024-01-01</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.4</priority>

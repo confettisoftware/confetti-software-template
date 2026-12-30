@@ -1,6 +1,7 @@
 // src/components/Layout.js
 
 import Head from 'next/head';
+import { useRouter } from 'next/router';
 import Script from 'next/script';
 import Navbar from './Navbar';
 import Link from 'next/link';
@@ -10,6 +11,10 @@ const Layout = ({
     title = 'Confetti Software | Fun Apps for iPhone & iPad',
     description = 'Fun apps for iPhone & iPad. Math Flash, SudokuPlus, TicTacToe+, LineWatch+, ColorTrip, and PalettePal on the App Store.'
 }) => {
+    // Each page's own address, with the trailing slash the site uses (see next.config.js)
+    const { pathname } = useRouter();
+    const pageUrl = `https://confettisoftware.com${pathname === '/' ? '/' : `${pathname}/`}`;
+
     return (
         <>
             <Head>
@@ -24,7 +29,7 @@ const Layout = ({
                 <meta property="og:title" content={title} />
                 <meta property="og:description" content={description} />
                 <meta property="og:type" content="website" />
-                <meta property="og:url" content="https://confettisoftware.com" />
+                <meta property="og:url" content={pageUrl} />
                 <meta property="og:image" content="https://confettisoftware.com/images/og-image.jpg" />
                 <meta property="og:image:width" content="1200" />
                 <meta property="og:image:height" content="630" />
@@ -32,7 +37,7 @@ const Layout = ({
                 <meta name="twitter:card" content="summary_large_image" />
                 <meta name="twitter:title" content={title} />
                 <meta name="twitter:description" content={description} />
-                <link rel="canonical" href="https://confettisoftware.com" />
+                <link rel="canonical" href={pageUrl} />
                 <link rel="icon" href="/favicon.svg" />
                 <link rel="preconnect" href="https://fonts.googleapis.com" />
                 <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
