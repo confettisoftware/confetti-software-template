@@ -14,8 +14,8 @@ const features = [
         icon: 'M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z'
     },
     {
-        title: 'Three New Colors a Day',
-        text: 'Everyone gets the same three colors each day. Come back tomorrow for new ones and keep your streak going.',
+        title: 'Daily Challenge',
+        text: 'Three new colors every day, the same for everyone. Come back tomorrow to keep your streak going.',
         color: 'bg-sky-500',
         icon: 'M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z'
     },
@@ -26,8 +26,8 @@ const features = [
         icon: 'M7 21a4 4 0 01-4-4V5a2 2 0 012-2h4a2 2 0 012 2v12a4 4 0 01-4 4zm0 0h12a2 2 0 002-2v-4a2 2 0 00-2-2h-2.343M11 7.343l1.657-1.657a2 2 0 012.828 0l2.829 2.829a2 2 0 010 2.828l-8.486 8.485M7 17h.01'
     },
     {
-        title: 'Practice All You Want',
-        text: 'Play extra rounds whenever you like. There is no limit, and practice never changes your daily score.',
+        title: 'Unlimited Free Play',
+        text: 'Play as many extra rounds as you like. Each one has three fresh colors and never changes your daily score or streak.',
         color: 'bg-indigo-500',
         icon: 'M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15'
     },
@@ -55,7 +55,7 @@ const GuessHue = () => {
     return (
         <Layout
             title="GuessHue - Daily Color Mixing Game | Confetti Software"
-            description="Mix paint to match three new colors every day and make the circle disappear. A daily color mixing game with unlimited practice and no ads."
+            description="Mix paint to match three new colors every day and make the circle disappear. A daily color mixing game with unlimited Free Play and no ads."
         >
             {/* Hero Section */}
             <div className="min-h-screen bg-white text-black relative overflow-hidden flex items-center justify-center px-4">
