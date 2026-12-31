@@ -1,6 +1,7 @@
 import Layout from '../components/Layout';
 import Link from 'next/link';
 import Image from 'next/image';
+import { trackAppStoreClick } from '../utils/analytics';
 
 const fontStyle = {
     fontFamily: '-apple-system, BlinkMacSystemFont, "SF Pro Display", "Helvetica Neue", Helvetica, Arial, sans-serif'
@@ -133,13 +134,28 @@ const NoiseWheel = () => {
                 </div>
             </section>
 
-            {/* Download Section: switch to the App Store badge once the app is live */}
+            {/* Download Section */}
             <section className="py-20 bg-white">
                 <div className="max-w-2xl mx-auto text-center px-4 sm:px-6">
                     <h2 className="text-2xl font-light text-black mb-6" style={fontStyle}>
-                        Coming Soon
+                        Available Now
                     </h2>
-                    <p className="text-gray-600 mb-8">Noise Wheel is coming to the App Store for iPhone.</p>
+                    <p className="text-gray-600 mb-8">Download Noise Wheel free from the App Store for iPhone</p>
+                    <a
+                        href="https://apps.apple.com/us/app/noise-wheel-brown-pink-green/id6853500091"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="inline-block"
+                        onClick={() => trackAppStoreClick('Noise Wheel')}
+                    >
+                        <Image
+                            src="/images/Download_on_the_App_Store_Badge_US-UK_RGB_blk_092917.svg"
+                            alt="Download on the App Store"
+                            width={120}
+                            height={40}
+                            className="h-10 w-auto hover:opacity-80 transition-opacity mx-auto"
+                        />
+                    </a>
                 </div>
             </section>
 
