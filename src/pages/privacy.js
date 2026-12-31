@@ -20,7 +20,7 @@ const PrivacyPolicy = () => {
                         Privacy
                     </h1>
                     <p className="text-lg text-gray-600 max-w-xl mx-auto mb-12">Your privacy matters to us</p>
-                    <p className="text-sm text-gray-500 mb-12">Last Updated: December 30, 2026</p>
+                    <p className="text-sm text-gray-500 mb-12">Last Updated: December 31, 2026</p>
                 </div>
             </div>
 
@@ -30,7 +30,7 @@ const PrivacyPolicy = () => {
                     <div className="backdrop-blur-sm bg-white/20 rounded-2xl p-8 border border-white/30 mb-8">
                         <p className="text-lg text-gray-700 leading-relaxed mb-6">
                             At Confetti Software, we take your privacy seriously. Our apps, including Math Flash, SudokuPlus, TicTacToe+, LineWatch+, ColorTrip,
-                            PalettePal, Noise Wheel, GuessHue, and Ear Game, are designed to respect your data and protect your privacy.
+                            PalettePal, Noise Wheel, GuessHue, Ear Game, and Trace-O-Matic, are designed to respect your data and protect your privacy.
                         </p>
                     </div>
 
@@ -199,6 +199,33 @@ const PrivacyPolicy = () => {
                                 <li>
                                     <strong>No Accounts, Ads, or Tracking:</strong> Ear Game has no sign-in, no ads, and no analytics, and it does not connect
                                     to our servers.
+                                </li>
+                            </ul>
+                            <p className="text-sm text-gray-600">Deleting the app removes all of its data from your device.</p>
+                        </div>
+
+                        <div className="backdrop-blur-sm bg-white/20 rounded-2xl p-8 border border-white/30">
+                            <h2
+                                className="text-xl font-medium text-black mb-4"
+                                style={{
+                                    fontFamily: '-apple-system, BlinkMacSystemFont, "SF Pro Display", "Helvetica Neue", Helvetica, Arial, sans-serif'
+                                }}
+                            >
+                                Trace-O-Matic Specific Privacy
+                            </h2>
+                            <p className="text-sm text-gray-600 mb-4">Trace-O-Matic does not collect any data. Everything stays on your device:</p>
+                            <ul className="list-disc list-inside mb-4 text-sm text-gray-600 space-y-2">
+                                <li>
+                                    <strong>Photos:</strong> You choose pictures with Apple&apos;s photo picker, so Trace-O-Matic only sees the ones you pick.
+                                    Outlines are made on your device. The app does not upload your pictures or keep copies of them.
+                                </li>
+                                <li>
+                                    <strong>Rating Requests:</strong> The app counts finished drawings and remembers when it last asked for a rating, so that it
+                                    does not ask too often. This stays on your device.
+                                </li>
+                                <li>
+                                    <strong>No Accounts, Ads, or Tracking:</strong> Trace-O-Matic has no sign-in, no ads, and no analytics, and it does not
+                                    connect to our servers. The Privacy and Support links open this website in your browser.
                                 </li>
                             </ul>
                             <p className="text-sm text-gray-600">Deleting the app removes all of its data from your device.</p>

@@ -172,6 +172,14 @@ const Layout = ({
                                         url: 'https://confettisoftware.com/eargame',
                                         applicationCategory: 'GameApplication',
                                         operatingSystem: 'iOS'
+                                    },
+                                    {
+                                        '@type': 'SoftwareApplication',
+                                        name: 'Trace-O-Matic',
+                                        description: 'Turn a photo into an outline and trace it on paper.',
+                                        url: 'https://confettisoftware.com/traceomatic',
+                                        applicationCategory: 'DesignApplication',
+                                        operatingSystem: 'iOS'
                                     }
                                 ]
                             }

@@ -63,6 +63,12 @@ const Navbar = () => {
             url: '/eargame',
             keywords: 'ear game, eargame, music, note, pitch, tone, ear training, perfect pitch, match, sound, daily, puzzle, game, streak'
         },
+        {
+            title: 'Trace-O-Matic',
+            description: 'Turn a photo into an outline and trace it on paper.',
+            url: '/traceomatic',
+            keywords: 'trace-o-matic, traceomatic, trace o matic, trace, tracing, light box, lightbox, outline, photo, line drawing, draw, sketch, paper, art, craft'
+        },
         { title: 'Games', description: 'All our mobile games', url: '/', keywords: 'games, gaming, mobile games, apps, entertainment, fun, play, interactive' },
         {
             title: 'Learning',
@@ -137,6 +143,9 @@ const Navbar = () => {
                                 </Link>
                                 <Link href="/eargame" className="block px-4 py-3 text-sm text-gray-700 hover:bg-white/50 transition-colors rounded-lg mx-2">
                                     Ear Game
+                                </Link>
+                                <Link href="/traceomatic" className="block px-4 py-3 text-sm text-gray-700 hover:bg-white/50 transition-colors rounded-lg mx-2">
+                                    Trace-O-Matic
                                 </Link>
                             </div>
                         </div>
@@ -282,6 +291,13 @@ const Navbar = () => {
                                 onClick={() => setIsMobileMenuOpen(false)}
                             >
                                 Ear Game
+                            </Link>
+                            <Link
+                                href="/traceomatic"
+                                className="block text-gray-600 hover:text-black transition-colors text-sm font-medium uppercase ml-2"
+                                onClick={() => setIsMobileMenuOpen(false)}
+                            >
+                                Trace-O-Matic
                             </Link>
                         </div>
 
