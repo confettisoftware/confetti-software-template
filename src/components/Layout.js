@@ -159,6 +159,14 @@ const Layout = ({
                                         url: 'https://confettisoftware.com/guesshue',
                                         applicationCategory: 'GameApplication',
                                         operatingSystem: 'iOS'
+                                    },
+                                    {
+                                        '@type': 'SoftwareApplication',
+                                        name: 'Ear Game',
+                                        description: 'Match three mystery notes by ear every day.',
+                                        url: 'https://confettisoftware.com/eargame',
+                                        applicationCategory: 'GameApplication',
+                                        operatingSystem: 'iOS'
                                     }
                                 ]
                             }

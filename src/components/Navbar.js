@@ -57,6 +57,12 @@ const Navbar = () => {
             url: '/guesshue',
             keywords: 'guesshue, guess hue, color mixing, paint, mix, match, daily, puzzle, game, color game, hue, shade, streak'
         },
+        {
+            title: 'Ear Game',
+            description: 'Match three mystery notes by ear every day.',
+            url: '/eargame',
+            keywords: 'ear game, eargame, music, note, pitch, tone, ear training, perfect pitch, match, sound, daily, puzzle, game, streak'
+        },
         { title: 'Games', description: 'All our mobile games', url: '/', keywords: 'games, gaming, mobile games, apps, entertainment, fun, play, interactive' },
         {
             title: 'Learning',
@@ -128,6 +134,9 @@ const Navbar = () => {
                                 </Link>
                                 <Link href="/guesshue" className="block px-4 py-3 text-sm text-gray-700 hover:bg-white/50 transition-colors rounded-lg mx-2">
                                     GuessHue
+                                </Link>
+                                <Link href="/eargame" className="block px-4 py-3 text-sm text-gray-700 hover:bg-white/50 transition-colors rounded-lg mx-2">
+                                    Ear Game
                                 </Link>
                             </div>
                         </div>
@@ -266,6 +275,13 @@ const Navbar = () => {
                                 onClick={() => setIsMobileMenuOpen(false)}
                             >
                                 GuessHue
+                            </Link>
+                            <Link
+                                href="/eargame"
+                                className="block text-gray-600 hover:text-black transition-colors text-sm font-medium uppercase ml-2"
+                                onClick={() => setIsMobileMenuOpen(false)}
+                            >
+                                Ear Game
                             </Link>
                         </div>
 
