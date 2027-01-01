@@ -163,7 +163,12 @@ const Layout = ({
                                         description: 'Mix paint to match three new colors every day.',
                                         url: 'https://confettisoftware.com/guesshue',
                                         applicationCategory: 'GameApplication',
-                                        operatingSystem: 'iOS'
+                                        operatingSystem: 'iOS',
+                                        offers: {
+                                            '@type': 'Offer',
+                                            price: '0.99',
+                                            priceCurrency: 'USD'
+                                        }
                                     },
                                     {
                                         '@type': 'SoftwareApplication',
