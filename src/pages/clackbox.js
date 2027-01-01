@@ -59,7 +59,7 @@ const Clackbox = () => {
     return (
         <Layout
             title="Clackbox - The Classic Shut the Box Game | Confetti Software"
-            description="Roll the dice and shut the tiles in this classic pub game for iPhone and iPad. Play alone or with up to four players. Free, with no ads."
+            description="Roll the dice and shut the tiles in this classic pub game for iPhone and iPad. Play alone or with up to four players. No ads."
         >
             {/* Hero Section */}
             <div className="min-h-screen bg-white text-black relative overflow-hidden flex items-center justify-center px-4">
@@ -143,7 +143,7 @@ const Clackbox = () => {
                     <h2 className="text-2xl font-light text-black mb-6" style={fontStyle}>
                         Coming Soon
                     </h2>
-                    <p className="text-gray-600 mb-8">Clackbox is coming to the App Store for iPhone and iPad. It will be free.</p>
+                    <p className="text-gray-600 mb-8">Clackbox is coming to the App Store for iPhone and iPad.</p>
                 </div>
             </section>
 
