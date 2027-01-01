@@ -180,6 +180,14 @@ const Layout = ({
                                         url: 'https://confettisoftware.com/traceomatic',
                                         applicationCategory: 'DesignApplication',
                                         operatingSystem: 'iOS'
+                                    },
+                                    {
+                                        '@type': 'SoftwareApplication',
+                                        name: 'Clackbox',
+                                        description: 'The classic Shut the Box dice game for one to four players.',
+                                        url: 'https://confettisoftware.com/clackbox',
+                                        applicationCategory: 'GameApplication',
+                                        operatingSystem: 'iOS'
                                     }
                                 ]
                             }

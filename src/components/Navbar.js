@@ -69,6 +69,12 @@ const Navbar = () => {
             url: '/traceomatic',
             keywords: 'trace-o-matic, traceomatic, trace o matic, trace, tracing, light box, lightbox, outline, photo, line drawing, draw, sketch, paper, art, craft'
         },
+        {
+            title: 'Clackbox',
+            description: 'The classic Shut the Box dice game for one to four players.',
+            url: '/clackbox',
+            keywords: 'clackbox, clack box, shut the box, dice, tiles, pub game, board game, numbers, math, family, pass and play, two player, game'
+        },
         { title: 'Games', description: 'All our mobile games', url: '/', keywords: 'games, gaming, mobile games, apps, entertainment, fun, play, interactive' },
         {
             title: 'Learning',
@@ -146,6 +152,9 @@ const Navbar = () => {
                                 </Link>
                                 <Link href="/traceomatic" className="block px-4 py-3 text-sm text-gray-700 hover:bg-white/50 transition-colors rounded-lg mx-2">
                                     Trace-O-Matic
+                                </Link>
+                                <Link href="/clackbox" className="block px-4 py-3 text-sm text-gray-700 hover:bg-white/50 transition-colors rounded-lg mx-2">
+                                    Clackbox
                                 </Link>
                             </div>
                         </div>
@@ -298,6 +307,13 @@ const Navbar = () => {
                                 onClick={() => setIsMobileMenuOpen(false)}
                             >
                                 Trace-O-Matic
+                            </Link>
+                            <Link
+                                href="/clackbox"
+                                className="block text-gray-600 hover:text-black transition-colors text-sm font-medium uppercase ml-2"
+                                onClick={() => setIsMobileMenuOpen(false)}
+                            >
+                                Clackbox
                             </Link>
                         </div>
 

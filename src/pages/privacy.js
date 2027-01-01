@@ -30,7 +30,8 @@ const PrivacyPolicy = () => {
                     <div className="backdrop-blur-sm bg-white/20 rounded-2xl p-8 border border-white/30 mb-8">
                         <p className="text-lg text-gray-700 leading-relaxed mb-6">
                             At Confetti Software, we take your privacy seriously. Our apps, including Math Flash, SudokuPlus, TicTacToe+, LineWatch+, ColorTrip,
-                            PalettePal, Noise Wheel, GuessHue, Ear Game, and Trace-O-Matic, are designed to respect your data and protect your privacy.
+                            PalettePal, Noise Wheel, GuessHue, Ear Game, Trace-O-Matic, and Clackbox, are designed to respect your data and protect your
+                            privacy.
                         </p>
                     </div>
 
@@ -226,6 +227,33 @@ const PrivacyPolicy = () => {
                                 <li>
                                     <strong>No Accounts, Ads, or Tracking:</strong> Trace-O-Matic has no sign-in, no ads, and no analytics, and it does not
                                     connect to our servers. The Privacy and Support links open this website in your browser.
+                                </li>
+                            </ul>
+                            <p className="text-sm text-gray-600">Deleting the app removes all of its data from your device.</p>
+                        </div>
+
+                        <div className="backdrop-blur-sm bg-white/20 rounded-2xl p-8 border border-white/30">
+                            <h2
+                                className="text-xl font-medium text-black mb-4"
+                                style={{
+                                    fontFamily: '-apple-system, BlinkMacSystemFont, "SF Pro Display", "Helvetica Neue", Helvetica, Arial, sans-serif'
+                                }}
+                            >
+                                Clackbox Specific Privacy
+                            </h2>
+                            <p className="text-sm text-gray-600 mb-4">Clackbox does not collect any data. Everything stays on your device:</p>
+                            <ul className="list-disc list-inside mb-4 text-sm text-gray-600 space-y-2">
+                                <li>
+                                    <strong>Games and Scores:</strong> The game in progress, your best score on each board, and the sound setting are saved only
+                                    on your device. There are no player names.
+                                </li>
+                                <li>
+                                    <strong>Rating Requests:</strong> The app counts finished games and remembers when it last asked for a rating, so that it
+                                    does not ask too often. This stays on your device.
+                                </li>
+                                <li>
+                                    <strong>No Accounts, Ads, or Tracking:</strong> Clackbox has no sign-in, no ads, and no analytics, and it does not connect
+                                    to our servers. The Privacy and Support links open this website in your browser.
                                 </li>
                             </ul>
                             <p className="text-sm text-gray-600">Deleting the app removes all of its data from your device.</p>
