@@ -244,8 +244,15 @@ const PrivacyPolicy = () => {
                             <p className="text-sm text-gray-600 mb-4">Clackbox does not collect any data. Everything stays on your device:</p>
                             <ul className="list-disc list-inside mb-4 text-sm text-gray-600 space-y-2">
                                 <li>
-                                    <strong>Games and Scores:</strong> The game in progress, your best score on each board, and the sound setting are saved only
-                                    on your device. There are no player names.
+                                    <strong>Games and Statistics:</strong> The game in progress, any player names you enter, and your scores and statistics for
+                                    each board are saved only on your device. Player names are optional.
+                                </li>
+                                <li>
+                                    <strong>Settings:</strong> Your board theme and your sound, haptics, and hints choices are saved only on your device.
+                                </li>
+                                <li>
+                                    <strong>Sharing:</strong> Nothing is shared unless you tap the share button. You then choose where to send your result,
+                                    which includes the scores, any player names in that game, and a link to this website.
                                 </li>
                                 <li>
                                     <strong>Rating Requests:</strong> The app counts finished games and remembers when it last asked for a rating, so that it
