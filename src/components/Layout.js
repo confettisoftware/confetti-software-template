@@ -176,7 +176,12 @@ const Layout = ({
                                         description: 'Match three mystery notes by ear every day.',
                                         url: 'https://confettisoftware.com/eargame',
                                         applicationCategory: 'GameApplication',
-                                        operatingSystem: 'iOS'
+                                        operatingSystem: 'iOS',
+                                        offers: {
+                                            '@type': 'Offer',
+                                            price: '0',
+                                            priceCurrency: 'USD'
+                                        }
                                     },
                                     {
                                         '@type': 'SoftwareApplication',
@@ -184,7 +189,12 @@ const Layout = ({
                                         description: 'Turn a photo into an outline and trace it on paper.',
                                         url: 'https://confettisoftware.com/traceomatic',
                                         applicationCategory: 'DesignApplication',
-                                        operatingSystem: 'iOS'
+                                        operatingSystem: 'iOS',
+                                        offers: {
+                                            '@type': 'Offer',
+                                            price: '0',
+                                            priceCurrency: 'USD'
+                                        }
                                     },
                                     {
                                         '@type': 'SoftwareApplication',

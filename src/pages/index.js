@@ -387,7 +387,21 @@ const Home = () => {
                                         Ear Game
                                     </h3>
                                     <p className="text-sm text-gray-700 mb-4">Daily note matching game</p>
-                                    <div className="text-xs text-gray-500 bg-gray-100 rounded-lg px-3 py-2 inline-block">Coming Soon</div>
+                                    <a
+                                        href="https://apps.apple.com/us/app/ear-game/id6854470566"
+                                        target="_blank"
+                                        rel="noopener noreferrer"
+                                        className="inline-block"
+                                        onClick={() => trackAppStoreClick('Ear Game')}
+                                    >
+                                        <Image
+                                            src="/images/Download_on_the_App_Store_Badge_US-UK_RGB_blk_092917.svg"
+                                            alt="Download on the App Store"
+                                            width={120}
+                                            height={40}
+                                            className="h-8 w-auto hover:opacity-80 transition-opacity"
+                                        />
+                                    </a>
                                 </div>
                             </div>
                         </div>
@@ -412,7 +426,21 @@ const Home = () => {
                                         Trace-O-Matic
                                     </h3>
                                     <p className="text-sm text-gray-700 mb-4">Turn photos into line drawings</p>
-                                    <div className="text-xs text-gray-500 bg-gray-100 rounded-lg px-3 py-2 inline-block">Coming Soon</div>
+                                    <a
+                                        href="https://apps.apple.com/us/app/trace-o-matic-light-box/id6854837154"
+                                        target="_blank"
+                                        rel="noopener noreferrer"
+                                        className="inline-block"
+                                        onClick={() => trackAppStoreClick('Trace-O-Matic')}
+                                    >
+                                        <Image
+                                            src="/images/Download_on_the_App_Store_Badge_US-UK_RGB_blk_092917.svg"
+                                            alt="Download on the App Store"
+                                            width={120}
+                                            height={40}
+                                            className="h-8 w-auto hover:opacity-80 transition-opacity"
+                                        />
+                                    </a>
                                 </div>
                             </div>
                         </div>
