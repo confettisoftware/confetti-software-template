@@ -193,6 +193,14 @@ const Layout = ({
                                         url: 'https://confettisoftware.com/clackbox',
                                         applicationCategory: 'GameApplication',
                                         operatingSystem: 'iOS'
+                                    },
+                                    {
+                                        '@type': 'SoftwareApplication',
+                                        name: 'Tumblebones',
+                                        description: 'Farkle, the push-your-luck dice game, for one to four players.',
+                                        url: 'https://confettisoftware.com/tumblebones',
+                                        applicationCategory: 'GameApplication',
+                                        operatingSystem: 'iOS'
                                     }
                                 ]
                             }

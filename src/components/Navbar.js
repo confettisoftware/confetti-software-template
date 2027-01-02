@@ -75,6 +75,12 @@ const Navbar = () => {
             url: '/clackbox',
             keywords: 'clackbox, clack box, shut the box, dice, tiles, pub game, board game, numbers, math, family, pass and play, two player, game'
         },
+        {
+            title: 'Tumblebones',
+            description: 'Farkle, the push-your-luck dice game, for one to four players.',
+            url: '/tumblebones',
+            keywords: 'tumblebones, tumble bones, farkle, 10000, ten thousand, zilch, greed, hot dice, dice, push your luck, board game, family, pass and play, two player, game'
+        },
         { title: 'Games', description: 'All our mobile games', url: '/', keywords: 'games, gaming, mobile games, apps, entertainment, fun, play, interactive' },
         {
             title: 'Learning',
@@ -155,6 +161,9 @@ const Navbar = () => {
                                 </Link>
                                 <Link href="/clackbox" className="block px-4 py-3 text-sm text-gray-700 hover:bg-white/50 transition-colors rounded-lg mx-2">
                                     Clackbox
+                                </Link>
+                                <Link href="/tumblebones" className="block px-4 py-3 text-sm text-gray-700 hover:bg-white/50 transition-colors rounded-lg mx-2">
+                                    Tumblebones
                                 </Link>
                             </div>
                         </div>
@@ -314,6 +323,13 @@ const Navbar = () => {
                                 onClick={() => setIsMobileMenuOpen(false)}
                             >
                                 Clackbox
+                            </Link>
+                            <Link
+                                href="/tumblebones"
+                                className="block text-gray-600 hover:text-black transition-colors text-sm font-medium uppercase ml-2"
+                                onClick={() => setIsMobileMenuOpen(false)}
+                            >
+                                Tumblebones
                             </Link>
                         </div>
 
